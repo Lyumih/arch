@@ -1,6 +1,6 @@
 {
   "name": "arch_app",
-  "version": "0.0.20261225143450",
+  "version": "0.0.20261226135945",
   "exports": {
     "node": {
       "import": "./node.mjs",
